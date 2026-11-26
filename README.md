@@ -22,7 +22,8 @@ No build step, no npm, no framework. Open `index.html` and it works.
 | `assets/img/avatar.png` | Placeholder monogram avatar — **replace with your photo** |
 | `assets/favicon.svg` | Browser tab icon |
 | `assets/og.png` | 1200×630 link-preview card for WeChat / LinkedIn / Twitter |
-| `resume.pdf` | Your CV, linked from the CV icon in the header |
+| `resume.pdf` | Your CV (updated 2027 version), linked from the red CV link |
+| `assets/files/APBC_2026_poster.pdf` | The APBC 2026 poster — opens when you click the G-UNet++ publication |
 | `404.html` | Not-found page, in the same theme |
 | `robots.txt`, `sitemap.xml` | SEO — already pointed at the live URL |
 | `CNAME.example` | Template for a custom domain — copy to `CNAME` only if you own the domain |
